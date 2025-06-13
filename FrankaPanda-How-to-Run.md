@@ -23,13 +23,18 @@ When using franka with xbot, and the Dagana as ecat slave
 1. ecat_master  
 ```source franka_xbot2/configs/ecat_master.bash```  
 ```ecat_master```
+(only with dagana)
+
 
 2. Franka server (from franka_xbot2 repo)  
 ``` ./franka_server```
+(find it in your /devel/lib/)
 
 3. ```Roscore``` (if not always on with the demon)
 
 4. ```xbot2-core --hw franka -C ./franka_xbot2/configs/franka.yaml```
+
+5.  ```xbot2-gui```
 
 
 # Control Steps - personalized with no xbot 
