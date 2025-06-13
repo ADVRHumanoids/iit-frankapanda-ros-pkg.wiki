@@ -14,6 +14,7 @@ When using franka with xbot, and the Dagana as ecat slave
 ### Prerequisites
 - this repo and https://github.com/ADVRHumanoids/franka_xbot2
 - preempt-rt system with at least two network cards ("embedded")
+- franka lib as written [here](https://frankaemika.github.io/docs/installation_linux.html#installing-from-the-ros-repositories) run sudo apt install ros-noetic-libfranka ros-noetic-franka-ros
 - ethernet connection **direct** between "embedded" and the franka box
 - ethernet connection "embedded" -> switch -> Dagana. Such switch should have the least amount of connection to handle. SO, connect this switch to another one. This second one can have all the other connection (internet, pilot, other pc)
 - *Note* there will be two emergency button: one "official" of the franka, the other connected to the power supply to which the dagana is connected.
